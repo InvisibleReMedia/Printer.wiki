@@ -1,3 +1,3 @@
 Printer documentation
 
-See [Source documentation](/invisibleReMedia/Printer/Printer/Help/index.html)
+See [Source documentation](Printer/Printer/Help/index.html)
